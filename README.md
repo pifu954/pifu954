@@ -11,6 +11,9 @@ C++ 工程师，目前在做工业软件（CAD 二次开发、大体积 C++ 工�
 - 单线程比 CRT `malloc` 快 **8×**，16 线程快 **18×**，常驻内存只有一半
 - 修过一个 x64 上必现的越界写：单层页表只覆盖 4GB，而 `VirtualAlloc` 返回的地址在 TB 级
 - 带基准数据、回归测试，以及一份写清"哪里还没做好"的[缺陷清单](https://github.com/pifu954/Cplusplus/blob/master/Project/ConcurrentMemoryPool/DESIGN.md)
+- 机器：Win11 / 16 逻辑核 / MSVC 19.43.34809
+- 构建：Ninja + RelWithDebInfo（cmake -DMP_UTF8_SOURCES=ON）
+- 命令：build\bench.exe 50000 3    日期：2026-12-03
 
 ### 接下来
 
